@@ -1,4 +1,4 @@
 Welcome to the EmuOS wiki!
 
-[Taskbar](taskbar)
-[Window](window)
+* [Taskbar](taskbar)
+* [Window](window)
