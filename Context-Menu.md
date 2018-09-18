@@ -1,13 +1,9 @@
-## jquery.ui-contextmenu - API documentation
-
-  * [Options](#options)
-  * [Menu Entry Properties](#menu-entry-properties)
-  * [Methods](#methods)
-  * [Events](#events)
-
+* [Options](#options)
+* [Menu Entry Properties](#menu-entry-properties)
+* [Methods](#methods)
+* [Events](#events)
 
 -------
-
 
 ### Options
 
