@@ -140,6 +140,7 @@ The following options are available:
 </dd>
 </dl>
 
+-------
 
 ### Menu Entry Properties
 
@@ -248,6 +249,7 @@ Following a list of available properties per menu entry:
 </dd>
 </dl>
 
+-------
 
 ### Methods
 
@@ -346,6 +348,7 @@ Following a list of available methods:
 </dd>
 </dl>
 
+-------
 
 ### Events
 
